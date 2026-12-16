@@ -75,7 +75,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="FileAlreadyExists" xml:space="preserve">
-    <value>O ficheiro «{0} » já existe. Utilize --force para substituir.</value>
+    <value>O ficheiro «{0} » já existe. Utilize --force para substituí-lo.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="GeneratedFile" xml:space="preserve">
@@ -88,7 +88,7 @@ Pode redistribuir cópias deste programa ao abrigo dos termos da Licença Públi
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionAppArgs" xml:space="preserve">
-    <value>{ARGUMENTS} s adicionais da linha de comandos a passar para a aplicação iniciada pelo feed.</value>
+    <value>{ARGUMENTS} es adicionais da linha de comandos a passar para a aplicação iniciada pelo feed.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCatalogUri" xml:space="preserve">
@@ -100,7 +100,7 @@ Pode redistribuir cópias deste programa ao abrigo dos termos da Licença Públi
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionContent" xml:space="preserve">
-    <value>{PATH} para um diretório que contenha conteúdo adicional a ser incorporado no bootstrapper. Pode gerar esse diretório utilizando o comando «0install export».</value>
+    <value>{PATH} para um diretório que contenha conteúdo adicional a ser incorporado no bootstrapper. Pode criar esse diretório utilizando o comando «0install export».</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCustomizableStorePath" xml:space="preserve">
@@ -108,7 +108,7 @@ Pode redistribuir cópias deste programa ao abrigo dos termos da Licença Públi
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionEstimatedRequiredSpace" xml:space="preserve">
-    <value>Mostra o espaço em disco estimado {SPACE} necessário (em bytes). Define implicitamente também a opção --customizable-store-path.</value>
+    <value>Mostra a estimativa do espaço em disco {SPACE} necessário (em bytes). Define implicitamente também a opção --customizable-store-path.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionForce" xml:space="preserve">
@@ -132,7 +132,7 @@ Pode redistribuir cópias deste programa ao abrigo dos termos da Licença Públi
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionTemplate" xml:space="preserve">
-    <value>{URI} ou o caminho para o executável do modelo de inicialização, ou o caminho para um diretório que contenha os ficheiros 0install.exe e zero-install.exe, para que a escolha seja feita automaticamente. Deixe sem definição para descarregar a partir da localização predefinida.</value>
+    <value>{URI} ou o caminho para o executável do modelo de inicialização, ou o caminho para um diretório que contenha os ficheiros 0install.exe e zero-install.exe, para que a escolha seja feita automaticamente. Deixe este parâmetro sem valor para efetuar o download a partir da localização predefinida.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionVersion" xml:space="preserve">

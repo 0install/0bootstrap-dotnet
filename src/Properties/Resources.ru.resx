@@ -59,11 +59,11 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="BootstrapperFor" xml:space="preserve">
-    <value>Программа для инициализации {0}</value>
+    <value>Средство начальной сборки для {0}</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="BuildingBootstrapper" xml:space="preserve">
-    <value>Сборка программы-загрузчика</value>
+    <value>Сборка программы начальной загрузки</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="DescriptionBootstrap" xml:space="preserve">
@@ -88,7 +88,7 @@
     <comment>Manually overriden.</comment>
   </data>
   <data name="OptionAppArgs" xml:space="preserve">
-    <value>Дополнительные аргументы командной строки {ARGUMENTS}, которые необходимо передать приложению, запускаемому фидом.</value>
+    <value>Дополнительные аргументы командной строки ( {ARGUMENTS} ), которые необходимо передать приложению, запускаемому фидом.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionCatalogUri" xml:space="preserve">
@@ -116,11 +116,11 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionHelp" xml:space="preserve">
-    <value>Показать встроенную справку.</value>
+    <value>Отобразить встроенную справку.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionIntegrateArgs" xml:space="preserve">
-    <value>{ARGUMENTS}, передаваемый в командной строке команде «0install integrate». Оставьте значение не задано, чтобы вообще не вызывать «0install integrate».</value>
+    <value>{ARGUMENTS}, передаваемый в командной строке команде «0install integrate». Оставьте не заданным, чтобы вообще не вызывать «0install integrate».</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionOutput" xml:space="preserve">
@@ -132,7 +132,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionTemplate" xml:space="preserve">
-    <value>{URI} или путь к исполняемому файлу шаблона bootstrap, или путь к каталогу, содержащему файлы 0install.exe и zero-install.exe, из которых будет произведен автоматический выбор. Оставьте параметр не заданным, чтобы загрузить из местоположения по умолчанию.</value>
+    <value>{URI} или путь к исполняемому файлу шаблона начальной настройки, или путь к каталогу, содержащему файлы 0install.exe и zero-install.exe, из которых будет произведен автоматический выбор. Оставьте параметр не заданным, чтобы загрузить из местоположения по умолчанию.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionVersion" xml:space="preserve">

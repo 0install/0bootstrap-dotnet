@@ -67,7 +67,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="DescriptionBootstrap" xml:space="preserve">
-    <value>Crea un «Bootstrapper» de Zero Install personalizado para ejecutar o integrar una fuente específica.</value>
+    <value>Compila un «Bootstrapper» de Zero Install personalizado para ejecutar o integrar una fuente específica.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="Downloading" xml:space="preserve">
@@ -83,7 +83,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="LicenseInfo" xml:space="preserve">
-    <value>Este programa se proporciona SIN NINGÚN TIPO DE GARANTÍA, en la medida en que lo permita la ley.
+    <value>Este programa se distribuye SIN NINGÚN TIPO DE GARANTÍA, en la medida en que lo permita la ley.
 Puedes redistribuir copias de este programa bajo los términos de la Licencia Pública General Reducida de GNU.</value>
     <comment>Automatically translated.</comment>
   </data>
@@ -92,7 +92,7 @@ Puedes redistribuir copias de este programa bajo los términos de la Licencia P�
     <comment>Manually overriden.</comment>
   </data>
   <data name="OptionCatalogUri" xml:space="preserve">
-    <value>La ruta « {URI} » del catálogo para sustituir el catálogo predeterminado. Solo se aplica si Zero Install aún no está implementado.</value>
+    <value>El archivo « {URI} » del catálogo para sustituir el catálogo predeterminado. Solo se aplica si aún no se ha implementado Zero Install.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionConfig" xml:space="preserve">
@@ -112,7 +112,7 @@ Puedes redistribuir copias de este programa bajo los términos de la Licencia P�
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionForce" xml:space="preserve">
-    <value>Sobrescribir los archivos existentes.</value>
+    <value>Sobrescribe los archivos existentes.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionHelp" xml:space="preserve">
@@ -132,7 +132,7 @@ Puedes redistribuir copias de este programa bajo los términos de la Licencia P�
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionTemplate" xml:space="preserve">
-    <value>{URI} o la ruta al ejecutable de la plantilla de arranque, o la ruta a un directorio que contenga 0install.exe y zero-install.exe para que se elija automáticamente. Déjalo sin configurar para descargarlo desde la ubicación predeterminada.</value>
+    <value>{URI} O bien la ruta al ejecutable de la plantilla de arranque, o bien la ruta a un directorio que contenga los archivos 0install.exe y zero-install.exe para que se elija uno automáticamente. Déjalo sin configurar para descargarlo desde la ubicación predeterminada.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionVersion" xml:space="preserve">
@@ -144,7 +144,7 @@ Puedes redistribuir copias de este programa bajo los términos de la Licencia P�
     <comment>Automatically translated.</comment>
   </data>
   <data name="WrongNumberOfArguments" xml:space="preserve">
-    <value>Número incorrecto de argumentos. Inténtalo de nuevo {0}</value>
+    <value>Número incorrecto de argumentos. Inténtalo de nuevo. {0}</value>
     <comment>Automatically translated.</comment>
   </data>
 </root>

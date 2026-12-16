@@ -120,7 +120,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionIntegrateArgs" xml:space="preserve">
-    <value>{ARGUMENTS} e da riga di comando da passare a '0install integrate'. Lasciare non impostato per non chiamare affatto '0install integrate'.</value>
+    <value>{ARGUMENTS} e della riga di comando da passare a '0install integrate'. Lasciare non impostato per non chiamare affatto '0install integrate'.</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionOutput" xml:space="preserve">

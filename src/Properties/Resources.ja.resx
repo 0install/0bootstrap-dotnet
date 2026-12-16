@@ -96,7 +96,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionConfig" xml:space="preserve">
-    <value>Zero Installの設定ファイル{0:OPTION} を特定の{1:VALUE} に設定します。Zero Installがまだ展開されていない場合にのみ、既存の設定ファイルを上書きします。</value>
+    <value>Zero Installの設定ファイル{0:OPTION} を特定の{1:VALUE} に設定します。Zero Installがまだデプロイされていない場合にのみ、既存の設定ファイルを上書きします。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionContent" xml:space="preserve">
@@ -132,7 +132,7 @@
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionTemplate" xml:space="preserve">
-    <value>{URI} または、ブートストラップテンプレート実行ファイルへのパス、あるいは 0install.exe と zero-install.exe が含まれており、自動的に選択されるディレクトリへのパスを指定します。設定しない場合は、デフォルトの場所からダウンロードされます。</value>
+    <value>{URI} または、ブートストラップテンプレート実行ファイルへのパス、あるいは 0install.exe と zero-install.exe が格納され、自動的に選択されるディレクトリへのパスを指定します。設定しない場合は、デフォルトの場所からダウンロードされます。</value>
     <comment>Automatically translated.</comment>
   </data>
   <data name="OptionVersion" xml:space="preserve">
